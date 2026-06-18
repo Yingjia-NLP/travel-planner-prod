@@ -1,0 +1,1 @@
+web: streamlit run travel_plan_streamlit_app.py --server.address=0.0.0.0 --server.port=$PORT

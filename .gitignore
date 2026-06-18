@@ -1,0 +1,28 @@
+# secrets
+.env
+*.env
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual env
+.venv/
+venv/
+env/
+miniconda3/
+
+# generated jobs and reports
+jobs/
+outputs/
+*.html
+
+# test files
+test_email_attachment.html
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
